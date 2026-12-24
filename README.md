@@ -13,6 +13,16 @@ Or the latest release from [Releases](https://github.com/wledm11-ai/stream-box-p
 
 TV edition & Downloader code **3520332**: [stream-box](https://github.com/wledm11-ai/stream-box)
 
+## 📸 Screenshots
+
+| Home | Movies |
+|---|---|
+| ![Home](screenshots/home.svg) | ![Movies](screenshots/movies.svg) |
+| **Series** | **Movie details** |
+| ![Series](screenshots/series.svg) | ![Movie details](screenshots/movie-detail.svg) |
+| **Cast** | |
+| ![Cast](screenshots/cast.svg) | |
+
 ## ✨ Features
 
 - 📡 Live TV, 🎬 Movies & Series, ⚽ Sports with EPG
